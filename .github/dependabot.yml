@@ -4,3 +4,19 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "bundler"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "gradle"
+    directories:
+      - "/android"
+      - "/android/analytics"
+      - "/android/analytics/app"
+      - "/android/gcm"
+      - "/android/gcm/app"
+      - "/android/gcm/gcmsender"
+      - "/android/signin"
+      - "/android/signin/app"
+    schedule:
+      interval: "weekly"
